@@ -10,7 +10,10 @@
 
 ###
 
-<h6 data-importer="text" align="left">I’m a passionate Full Stack Developer 💻 , building  modern & scalable 🌐 web applications with ⚡ modern web technologies🚀. Always learning 📚, creating 🛠️, and turning 💡 ideas into real-world 🌍 digital experiences. ✨🔥<br><br><br>🔭 Currently Learning: Building intelligent full-stack applications by integrating AI models and modern web technologies.<br>🧠 Problem Solving: Solving DSA problems in Java to improve logical thinking and coding efficiency.</h6>
+<h6 data-importer="text" align="left">I’m a passionate Full Stack Developer 💻 , building  modern & scalable 🌐 web applications with ⚡ modern web technologies🚀. Always learning 📚, creating 🛠️, and turning 💡 ideas into real-world 🌍 digital experiences. ✨🔥<br><br><br>
+  
+ - 🔭 **Currently Learning:** Building intelligent full-stack applications by integrating AI models and modern web technologies.<br>
+ - 🧠 **Problem Solving:** Solving DSA problems in Java to improve logical thinking and coding efficiency.</h6>
 
 ###
 
